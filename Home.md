@@ -36,8 +36,7 @@ Recibe una propiedad que es una funcion que recibe un nuevo punto como parametro
 ```
 
 
-##Google Analytics
-
+## Google Analytics
 
 ```
 <script>
