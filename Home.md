@@ -1,9 +1,28 @@
-Welcome to the HayBasura wiki!
+# Componentes
 
-Firebase SDK
+## App
+Se encarga de la conexion con Firebase
 
-<script src="https://www.gstatic.com/firebasejs/4.2.0/firebase.js"></script>
-<script>
+## Map
+Se encarga de dibujar el mapa y sus puntos.
+Recibe dos propiedades, `points` que es un array de puntos, y `onNewPoint` que es una funcion que recibe un nuevo punto como parametro.
+
+Un punto tiene la siguiente forma:
+
+```
+{
+  lat: number,
+  long: number,
+  photoUrl: string
+}
+```
+
+## NewPoint
+
+Recibe una propiedad que es una funcion que recibe un nuevo punto como parametro.
+
+
+```
   // Initialize Firebase
   var config = {
     apiKey: "AIzaSyBqTlsuEbZjVFZHqj210WNaekKffMiF-5Q",
@@ -14,4 +33,4 @@ Firebase SDK
     messagingSenderId: "599927924989"
   };
   firebase.initializeApp(config);
-</script>
+```
