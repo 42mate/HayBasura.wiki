@@ -1,7 +1,7 @@
 # Componentes
 
 ## App
-Se encarga de la conexion con Firebase
+Se encarga de la conexion con Firebase: Obtener los puntos guardados y guardar nuevos puntos.
 
 ## Map
 Se encarga de dibujar el mapa y sus puntos.
